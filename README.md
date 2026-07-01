@@ -106,8 +106,8 @@ See vercel.json for:
 
 ## Support
 
-Email: hello@quittercreative.com
-Phone: (404) 555-1234
+Email: info@quittercreative.com
+Phone: (470) 687-0058
 HQ: Atlanta, Georgia
 
 ---
